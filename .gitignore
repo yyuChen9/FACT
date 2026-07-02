@@ -1,0 +1,54 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and local environment variables
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Packaging artifacts
+build/
+dist/
+*.egg-info/
+
+# IDE and notebook state
+.vscode/
+.idea/
+.ipynb_checkpoints/
+*.code-workspace
+
+# Codex and local agent state
+.agents/
+.codex/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Training outputs and experiment tracking
+checkpoint/
+checkpoints/
+outputs/
+runs/
+wandb/
+*.log
+
+# User-managed datasets
+datasets/
+
+# ODIR raw and generated sample data
+/data/ODIR/raw_images/
+/data/ODIR/images/
+/data/ODIR/labels/
+/data/ODIR/ODIR-5K_annotations_clean.csv
+/data/ODIR/~$*.xlsx
